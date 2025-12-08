@@ -1,5 +1,6 @@
 {
   "dependencies": {
+    "com.meta.xr.sdk.all": "81.0.0",
     "com.unity.ai.navigation": "2.0.9",
     "com.unity.collab-proxy": "2.10.2",
     "com.unity.ide.rider": "3.0.38",
@@ -12,7 +13,9 @@
     "com.unity.ugui": "2.0.0",
     "com.unity.visualscripting": "1.9.7",
     "com.unity.xr.interaction.toolkit": "3.2.2",
-    "org.khronos.unitygltf": "https://github.com/KhronosGroup/UnityGLTF.git",
+    "com.unity.xr.management": "4.5.3",
+    "com.unity.xr.oculus": "4.5.2",
+    "org.khronos.unitygltf": "2.18.5",
     "com.unity.modules.accessibility": "1.0.0",
     "com.unity.modules.ai": "1.0.0",
     "com.unity.modules.androidjni": "1.0.0",
@@ -45,5 +48,14 @@
     "com.unity.modules.vr": "1.0.0",
     "com.unity.modules.wind": "1.0.0",
     "com.unity.modules.xr": "1.0.0"
-  }
+  },
+  "scopedRegistries": [
+    {
+      "name": "Needle",
+      "url": "https://packages.needle.tools",
+      "scopes": [
+        "org.khronos.unitygltf"
+      ]
+    }
+  ]
 }
