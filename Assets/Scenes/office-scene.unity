@@ -328300,7 +328300,7 @@ GameObject:
   m_Component:
   - component: {fileID: 415682904447039005}
   m_Layer: 0
-  m_Name: GLTFNode3
+  m_Name: scene geometry
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
