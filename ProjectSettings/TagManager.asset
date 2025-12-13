@@ -8,11 +8,12 @@ TagManager:
   - Bottle
   - Pen
   - Rubix Cube
+  - GRAB ME
   layers:
   - Default
   - TransparentFX
   - Ignore Raycast
-  - 
+  - Grabbable
   - Water
   - UI
   - 
