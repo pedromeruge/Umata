@@ -38,7 +38,6 @@ public class OVRGrabObject : MonoBehaviour
         }
     }
 
-    // IMPORTANT: velocity sampling happens here
     void LateUpdate()
     {
         if (!isHolding)

@@ -16,7 +16,7 @@ public class OVRJoystickTurn : MonoBehaviour
         if (Mathf.Abs(turnInput) < 0.1f)
             return;
 
-        // Rotate player horizontally (Y axis only)
+        // Rotate player horizontally
         playerRig.Rotate(Vector3.up, turnInput * turnSpeed * Time.deltaTime);
     }
 }

@@ -16,7 +16,7 @@ public class OVRJoystickLocomotion : MonoBehaviour
         if (input.sqrMagnitude < 0.01f)
             return;
 
-        // Get forward direction from headset (ignore vertical tilt)
+        // Get forward direction from headset
         Vector3 forward = head.forward;
         forward.y = 0;
         forward.Normalize();
