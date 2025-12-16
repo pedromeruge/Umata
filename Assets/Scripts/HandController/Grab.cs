@@ -115,8 +115,8 @@ public class OVRGrabObject : MonoBehaviour
     {
         if (((1 << other.gameObject.layer) & grabLayer) == 0)
             return;
-
-        if (!other.CompareTag("GRAB ME"))
+        if (!other.CompareTag("GRAB ME") && !other.CompareTag("G_Apple") && !other.CompareTag("G_Water") && !other.CompareTag("G_Fan")
+            && !other.CompareTag("G_Coffee") && !other.CompareTag("G_Tissue") && !other.CompareTag("G_Keyboard"))
             return;
 
         if (!candidates.Contains(other))

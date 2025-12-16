@@ -9,6 +9,12 @@ TagManager:
   - Pen
   - Rubix Cube
   - GRAB ME
+  - G_Apple
+  - G_Fan
+  - G_Coffee
+  - G_Tissue
+  - G_Water
+  - G_Keyboard
   layers:
   - Default
   - TransparentFX
