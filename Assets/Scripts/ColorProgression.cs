@@ -17,55 +17,60 @@ public class ColorProgression : MonoBehaviour
 
     private void Awake()
     {
-  
+        // Singleton
         if (Instance != null && Instance != this)
         {
             Destroy(gameObject);
             return;
         }
-
         Instance = this;
+    }
 
-
-
+    private void Start()
+    {
         if (volume == null)
         {
-            Debug.LogError("ColorProgression: Volume reference missing.");
+            Debug.LogError("ColorProgression: Volume not assigned.");
             return;
         }
 
+        // 🔥 CRITICAL: clone the profile for runtime use
+        volume.profile = Instantiate(volume.sharedProfile);
+
         if (!volume.profile.TryGet(out colorAdjustments))
         {
-            Debug.LogError("ColorProgression: ColorAdjustments not found in Volume profile.");
+            Debug.LogError("ColorProgression: ColorAdjustments missing in Volume.");
+            return;
         }
 
-        UpdateColorImmediate();
+        // Force initial black & white
+        SetStageImmediate(0);
+
+        Debug.Log("ColorProgression initialized. Saturation = " +
+                  colorAdjustments.saturation.value);
     }
 
-   
+    // ===== PUBLIC API =====
+
     public void AdvanceColor()
     {
-        colorStage = Mathf.Clamp(colorStage + 1, 0, 6);
-        SmoothUpdateColor();
+        SetStage(colorStage + 1);
     }
 
     public void SetStage(int stage)
     {
         colorStage = Mathf.Clamp(stage, 0, 6);
-        SmoothUpdateColor();
-    }
-
-
-    private void UpdateColorImmediate()
-    {
-        float saturation = Mathf.Lerp(-100f, 0f, colorStage / 6f);
-        colorAdjustments.saturation.value = saturation;
-    }
-
-    private void SmoothUpdateColor()
-    {
         StopAllCoroutines();
         StartCoroutine(SmoothTransition());
+    }
+
+    // ===== INTERNAL =====
+
+    private void SetStageImmediate(int stage)
+    {
+        colorStage = Mathf.Clamp(stage, 0, 6);
+        colorAdjustments.saturation.value =
+            Mathf.Lerp(-100f, 0f, colorStage / 6f);
     }
 
     private System.Collections.IEnumerator SmoothTransition()
@@ -85,28 +90,5 @@ public class ColorProgression : MonoBehaviour
         }
 
         colorAdjustments.saturation.value = target;
-    }
-
-        private void Start()
-    {
-    
-        SetStageImmediate(0);
-    }
-    
-    private void SetStageImmediate(int stage)
-    {
-        colorStage = Mathf.Clamp(stage, 0, 6);
-    
-        if (colorAdjustments == null)
-        {
-            if (!volume.profile.TryGet(out colorAdjustments))
-            {
-                Debug.LogError("ColorProgression: ColorAdjustments missing.");
-                return;
-            }
-        }
-    
-        float saturation = Mathf.Lerp(-100f, 0f, colorStage / 6f);
-        colorAdjustments.saturation.value = saturation;
     }
 }

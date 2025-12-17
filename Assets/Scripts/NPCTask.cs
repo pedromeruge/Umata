@@ -20,7 +20,9 @@ public class NPCTask : MonoBehaviour
     [SerializeField] private TaskObjectReceiver taskReceiver;
     private EmotionUIController emotionUIController;
     private bool taskCompleted = false;
-    [SerializeField] private ColorProgression colorProgression;
+
+    [SerializeField] private AudioSource audioSource;
+    [SerializeField] private AudioClip completeTaskSFX;
     
     private void Awake()
     {
@@ -69,9 +71,13 @@ public class NPCTask : MonoBehaviour
             taskCompleted = true;
             emotionUIController.ChangeEmotionToType(EmotionUIController.emotionType.happy);
     
-           
+            if (audioSource != null && completeTaskSFX != null)
+            {
+                audioSource.PlayOneShot(completeTaskSFX);
+            }
+
             ColorProgression.Instance?.AdvanceColor();
-    
+
             GlobalTaskManager.instance.addCompletedTask(this);
         }
     }
