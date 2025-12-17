@@ -86,4 +86,27 @@ public class ColorProgression : MonoBehaviour
 
         colorAdjustments.saturation.value = target;
     }
+
+        private void Start()
+    {
+    
+        SetStageImmediate(0);
+    }
+    
+    private void SetStageImmediate(int stage)
+    {
+        colorStage = Mathf.Clamp(stage, 0, 6);
+    
+        if (colorAdjustments == null)
+        {
+            if (!volume.profile.TryGet(out colorAdjustments))
+            {
+                Debug.LogError("ColorProgression: ColorAdjustments missing.");
+                return;
+            }
+        }
+    
+        float saturation = Mathf.Lerp(-100f, 0f, colorStage / 6f);
+        colorAdjustments.saturation.value = saturation;
+    }
 }
