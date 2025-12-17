@@ -11,7 +11,7 @@ GameObject:
   - component: {fileID: 8383877905967795449}
   - component: {fileID: 5029450846908753831}
   - component: {fileID: 5840337259862230551}
-  m_Layer: 3
+  m_Layer: 0
   m_Name: Circle.001_Material.002
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -100,7 +100,7 @@ GameObject:
   - component: {fileID: 2744126116606609757}
   - component: {fileID: 6311447067331184083}
   - component: {fileID: 2066663997742141021}
-  m_Layer: 3
+  m_Layer: 0
   m_Name: Circle.002_Material.001
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -192,7 +192,7 @@ GameObject:
   - component: {fileID: 3853534768093669675}
   - component: {fileID: 1814675233329450999}
   - component: {fileID: 8673172617875668186}
-  m_Layer: 3
+  m_Layer: 0
   m_Name: Coffee Grabbable
   m_TagString: G_Coffee
   m_Icon: {fileID: 0}
