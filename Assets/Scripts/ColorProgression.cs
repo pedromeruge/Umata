@@ -76,10 +76,10 @@ public class ColorProgression : MonoBehaviour
     private System.Collections.IEnumerator SmoothTransition()
     {
         float start = colorAdjustments.saturation.value;
-        float target = Mathf.Lerp(-100f, 0f, colorStage / 6f);
+        float target = Mathf.Lerp(-100f, 100f, colorStage / 6f);
 
         float t = 0f;
-        const float duration = 1.2f;
+        const float duration = 2f;
 
         while (t < duration)
         {
