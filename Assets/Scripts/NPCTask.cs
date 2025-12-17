@@ -20,6 +20,7 @@ public class NPCTask : MonoBehaviour
     [SerializeField] private TaskObjectReceiver taskReceiver;
     private EmotionUIController emotionUIController;
     private bool taskCompleted = false;
+    [SerializeField] private ColorProgression colorProgression;
     
     private void Awake()
     {
@@ -67,9 +68,11 @@ public class NPCTask : MonoBehaviour
         {
             taskCompleted = true;
             emotionUIController.ChangeEmotionToType(EmotionUIController.emotionType.happy);
+    
+           
+            ColorProgression.Instance?.AdvanceColor();
+    
             GlobalTaskManager.instance.addCompletedTask(this);
         }
     }
-
-
 }
