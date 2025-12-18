@@ -4,7 +4,7 @@ using UnityEngine;
 public class WateringLogic : MonoBehaviour
 {
     [Header("Pour Settings")]
-    [SerializeField] private float pourAngle = 45f;
+    [SerializeField] private float pourAngle = 20f;
     [SerializeField] private Transform spoutTransform;
 
     [Header("Water Ray")]
@@ -50,7 +50,7 @@ public class WateringLogic : MonoBehaviour
  
         // Pour when tilted downward past -20
         // TODO: doesnt cover when rotated backwards
-        return xRotation < -20f;
+        return xRotation < -pourAngle;
     }
 
     void playWaterParticle() {
