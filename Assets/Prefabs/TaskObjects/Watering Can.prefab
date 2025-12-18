@@ -291,8 +291,9 @@ MonoBehaviour:
   waterableLayer:
     serializedVersion: 2
     m_Bits: 64
-  requiredWaterTime: 1
+  requiredWaterTime: 2
   waterParticles: {fileID: 1264315403123383960}
+  waterPlane: {fileID: 2194503967124577009}
 --- !u!1 &2194503967124577009
 GameObject:
   m_ObjectHideFlags: 0
@@ -305,7 +306,7 @@ GameObject:
   - component: {fileID: 4807213976201203665}
   - component: {fileID: 5122068057586220480}
   m_Layer: 0
-  m_Name: Water
+  m_Name: WaterPlane
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
