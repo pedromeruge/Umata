@@ -21,6 +21,9 @@ public class WateringLogic : MonoBehaviour
     private WaterableScript currentTarget;
     private float waterTimer;
     private bool doneWatering; // to prevent multiple growths per watering can
+    [SerializeField] private AudioSource pouringAudioSource;
+    [SerializeField] private AudioClip pouringSfx;
+    private bool pouringSfxPlaying;
 
     void Update()
     {
@@ -28,6 +31,7 @@ public class WateringLogic : MonoBehaviour
         {
             ResetWatering();
             stopWaterParticle();
+            StopPouringSfx();
             return;
         }
 
@@ -47,6 +51,14 @@ public class WateringLogic : MonoBehaviour
         // Normalize to [-180, 180]
         if (xRotation > 180f)
             xRotation -= 360f;
+
+        if (!pouringSfxPlaying)
+        {
+            pouringAudioSource.clip = pouringSfx;
+            pouringAudioSource.loop = true;
+            pouringAudioSource.Play();
+            pouringSfxPlaying = true;
+        }
  
         // Pour when tilted downward past -20
         // TODO: doesnt cover when rotated backwards
@@ -139,5 +151,15 @@ public class WateringLogic : MonoBehaviour
         Gizmos.DrawRay(
         spoutTransform.position,
         Vector3.down * maxDistance);
+    }
+
+    private void StopPouringSfx()
+    {
+        if (!pouringSfxPlaying)
+            return;
+
+        pouringAudioSource.Stop();
+        pouringAudioSource.loop = false;
+        pouringSfxPlaying = false;
     }
 }
