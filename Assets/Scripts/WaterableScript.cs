@@ -9,6 +9,7 @@ public class WaterableScript : MonoBehaviour
 
     [Header("End Scene Transition")]
     [SerializeField] string sceneAnimationKey;
+    [SerializeField] GameObject ladderObject;
 
     private int growthIndex = 0;
     private float lastGrowTime = -Mathf.Infinity;
@@ -43,6 +44,10 @@ public class WaterableScript : MonoBehaviour
         {
             Debug.Log("End animation");
             AnimationManager.Instance.Play(sceneAnimationKey);
+            if (ladderObject != null)
+            {
+                ladderObject.SetActive(true);
+            }
         }
 
     }
