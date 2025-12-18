@@ -24,6 +24,9 @@ public class WaterableScript : MonoBehaviour
         if (Time.time < lastGrowTime + growthCooldown)
             return;
 
+        if (growthIndex >= maxGrowthStages)
+            return;
+
         lastGrowTime = Time.time;
         AnimationManager.Instance.Play(plantAnimationKey, growthIndex);
 
@@ -32,14 +35,15 @@ public class WaterableScript : MonoBehaviour
             audioSource.PlayOneShot(growSound);
         }
         
-        if (growthIndex + 1 >= maxGrowthStages)
+        growthIndex++;
+
+        Debug.Log($"Plant grew to stage {growthIndex}");
+
+        if (growthIndex >= maxGrowthStages)
         {
             Debug.Log("End animation");
             AnimationManager.Instance.Play(sceneAnimationKey);
         }
-
-        growthIndex++;
-        Debug.Log("WaterableScript: Growing plant " + gameObject.name + " to stage " + (growthIndex + 1));
 
     }
 }
