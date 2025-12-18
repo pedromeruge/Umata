@@ -13,6 +13,9 @@ public class WaterableScript : MonoBehaviour
     private int growthIndex = 0;
     private float lastGrowTime = -Mathf.Infinity;
 
+    public AudioSource audioSource;
+    public AudioClip growSound;
+
 
     public void Grow()
     {
@@ -24,6 +27,11 @@ public class WaterableScript : MonoBehaviour
         lastGrowTime = Time.time;
         AnimationManager.Instance.Play(plantAnimationKey, growthIndex);
 
+        if (audioSource != null && growSound != null)
+        {
+            audioSource.PlayOneShot(growSound);
+        }
+        
         if (growthIndex + 1 >= maxGrowthStages)
         {
             Debug.Log("End animation");
