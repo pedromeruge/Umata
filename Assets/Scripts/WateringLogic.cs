@@ -38,17 +38,10 @@ public class WateringLogic : MonoBehaviour
         // Read local X rotation (0–360)
         float xRotation = transform.localEulerAngles.x;
 
-        Debug.Log("WateringLogic: X Rotation = " + xRotation);
         // Normalize to [-180, 180]
         if (xRotation > 180f)
             xRotation -= 360f;
-
-        Debug.Log("WateringLogic: Normalized X Rotation = " + xRotation);
-        // Now xRotation:
-        // 0 = forward
-        // 90 = upward
-        // negative = downward past forward
-
+ 
         // Pour when tilted downward past -20
         // TODO: doesnt cover when rotated backwards
         return xRotation < -20f;
@@ -74,24 +67,26 @@ public class WateringLogic : MonoBehaviour
 
             if (hitTarget != currentTarget)
             {
-                Debug.Log("WateringLogic: New target detected: " + hitTarget.gameObject.name);
+                // Debug.Log("WateringLogic: New target detected: " + hitTarget.gameObject.name);
                 ResetWatering();
                 currentTarget = hitTarget;
             }
 
             if (currentTarget != null)
             {
-                Debug.Log("WateringLogic: Watering " + currentTarget.gameObject.name);
+                // Debug.Log("WateringLogic: Watering " + currentTarget.gameObject.name);
                 waterTimer += Time.deltaTime;
 
                 if (waterTimer >= requiredWaterTime)
                 {
-                    currentTarget.Water();
+                    Debug.Log("WateringLogic: water object " + currentTarget.gameObject.name);
+                    currentTarget.Grow();
+                    ResetWatering();
                 }
             }
         }
         else {
-            Debug.Log("WateringLogic: No waterable target in sight.");
+            // Debug.Log("WateringLogic: No waterable target in sight.");
             ResetWatering();
         }
     }

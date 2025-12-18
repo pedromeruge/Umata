@@ -3,18 +3,36 @@ using UnityEngine;
 public class WaterableScript : MonoBehaviour
 {
     [Header("Growth")]
-    public float growthRate = 0.2f;
-    public float maxScale = 2f;
+    [SerializeField] string plantAnimationKey;
+    [SerializeField] int maxGrowthStage = 6;
+    [SerializeField] float growthCooldown = 2f;
 
-    public void Water()
+    [Header("End Scene Transition")]
+    [SerializeField] string sceneAnimationKey;
+
+    private int growthIndex = 1;
+    private float lastGrowTime = -Mathf.Infinity;
+
+
+    public void Grow()
     {
-        Debug.Log("Grow bitch");
-        Vector3 newScale = transform.localScale + Vector3.one * growthRate;
+        Debug.Log("Plant watered");
+        // Cooldown check
+        if (Time.time < lastGrowTime + growthCooldown)
+            return;
 
-        transform.localScale = Vector3.Min(
-            newScale,
-            Vector3.one * maxScale
-        );
+        lastGrowTime = Time.time;
+
+        growthIndex++;
+        Debug.Log("WaterableScript: Growing plant " + gameObject.name + " to stage " + growthIndex);
+        AnimationManager.Instance.Play(plantAnimationKey, growthIndex);
+
+        if (growthIndex >= maxGrowthStage)
+        {
+            Debug.Log("End screen");
+            // AnimationManager.Instance.Play(sceneAnimationKey);
+        }
+
     }
 }
 
