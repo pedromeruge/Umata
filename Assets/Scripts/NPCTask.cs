@@ -3,15 +3,6 @@ using UnityEngine;
 
 public class NPCTask : MonoBehaviour
 {
-    public enum TaskState
-    {
-        NoProgress, // no items retrieved yet
-        ProgressingForward, // one or more correct items retrieved, but not all needed
-        ProgressingBackward, // one or more incorrect items retrieved
-
-        Completed // all relevant items retrieved, and no incorrect items present 
-    }
-    private TaskState taskState = TaskState.NoProgress;
 
     [Header("Required Items")]
     public List<RequiredItem> requiredItems = new List<RequiredItem>();

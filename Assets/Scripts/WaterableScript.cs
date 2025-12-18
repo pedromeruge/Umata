@@ -4,13 +4,13 @@ public class WaterableScript : MonoBehaviour
 {
     [Header("Growth")]
     [SerializeField] string plantAnimationKey;
-    [SerializeField] int maxGrowthStage = 6;
+    [SerializeField] int maxGrowthStages = 6;
     [SerializeField] float growthCooldown = 2f;
 
     [Header("End Scene Transition")]
     [SerializeField] string sceneAnimationKey;
 
-    private int growthIndex = 1;
+    private int growthIndex = 0;
     private float lastGrowTime = -Mathf.Infinity;
 
 
@@ -22,16 +22,16 @@ public class WaterableScript : MonoBehaviour
             return;
 
         lastGrowTime = Time.time;
-
-        growthIndex++;
-        Debug.Log("WaterableScript: Growing plant " + gameObject.name + " to stage " + growthIndex);
         AnimationManager.Instance.Play(plantAnimationKey, growthIndex);
 
-        if (growthIndex >= maxGrowthStage)
+        if (growthIndex + 1 >= maxGrowthStages)
         {
-            Debug.Log("End screen");
-            // AnimationManager.Instance.Play(sceneAnimationKey);
+            Debug.Log("End animation");
+            AnimationManager.Instance.Play(sceneAnimationKey);
         }
+
+        growthIndex++;
+        Debug.Log("WaterableScript: Growing plant " + gameObject.name + " to stage " + (growthIndex + 1));
 
     }
 }

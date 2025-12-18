@@ -32,14 +32,18 @@ public class AnimationManager : MonoBehaviour
         }
     }
 
-    public void Play(string key, int animationIndex=1)
+    public void Play(string key, int animationIndex=0)
     {
-        if (!registry.TryGetValue(key, out var animatable))
+        if (!registry.TryGetValue(key, out var animatable)) {
+            Debug.LogWarning("AnimationManager: No animatable object found for key " + key);
             return;
-
-        if (animationIndex < 0 || animationIndex >= animatable.animations.Count)
+        }
+        if (animationIndex < 0 || animationIndex >= animatable.animations.Count) {
+            Debug.Log("AnimationManager: Invalid animation index " + animationIndex + " for key " + key);
             return;
+        }
 
+        Debug.Log("AnimationManager: Playing animation " + key + " index " + animationIndex);
         StartCoroutine(Animate(animatable, animatable.animations[animationIndex]));
     }
 
