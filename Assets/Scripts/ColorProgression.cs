@@ -15,6 +15,18 @@ public class ColorProgression : MonoBehaviour
 
     private ColorAdjustments colorAdjustments;
 
+    [SerializeField]
+private float[] saturationStages = new float[]
+{
+    -100f,  // Stage 0
+    -90f,   // Stage 1
+    -60f,   // Stage 2
+    -30f,   // Stage 3
+    -10f,   // Stage 4
+     40f,   // Stage 5
+    100f    // Stage 6
+};
+
     private void Awake()
     {
         // Singleton
@@ -76,7 +88,7 @@ public class ColorProgression : MonoBehaviour
     private System.Collections.IEnumerator SmoothTransition()
     {
         float start = colorAdjustments.saturation.value;
-        float target = Mathf.Lerp(-100f, 100f, colorStage / 6f);
+        float target = GetTargetSaturation();
 
         float t = 0f;
         const float duration = 2f;
@@ -90,5 +102,11 @@ public class ColorProgression : MonoBehaviour
         }
 
         colorAdjustments.saturation.value = target;
+    }
+
+    private float GetTargetSaturation()
+    {
+        int index = Mathf.Clamp(colorStage, 0, saturationStages.Length - 1);
+        return saturationStages[index];
     }
 }
