@@ -24,14 +24,14 @@ public class WaterableScript : MonoBehaviour
         if (Time.time < lastGrowTime + growthCooldown)
             return;
 
+        lastGrowTime = Time.time;
+        AnimationManager.Instance.Play(plantAnimationKey, growthIndex);
+
         if (audioSource != null && growSound != null)
         {
             audioSource.PlayOneShot(growSound);
         }
-
-        lastGrowTime = Time.time;
-        AnimationManager.Instance.Play(plantAnimationKey, growthIndex);
-
+        
         if (growthIndex + 1 >= maxGrowthStages)
         {
             Debug.Log("End animation");
