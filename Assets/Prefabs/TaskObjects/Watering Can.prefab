@@ -287,7 +287,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: '::'
   pourAngle: 30
   spoutTransform: {fileID: 2256051360567115611}
-  maxDistance: 0.8
+  maxDistance: 1.5
   waterableLayer:
     serializedVersion: 2
     m_Bits: 64
@@ -592,7 +592,7 @@ ParticleSystem:
     startLifetime:
       serializedVersion: 2
       minMaxState: 0
-      scalar: 0.4
+      scalar: 0.55
       minScalar: 5
       maxCurve:
         serializedVersion: 2
