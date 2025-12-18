@@ -8,6 +8,9 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/Scenes/office-scene.unity
     guid: 0f3b75f91161e401ab4275de0f4e175c
+  - enabled: 1
+    path: Assets/Scenes/garden.unity
+    guid: a72ae9a991439cc4686ebdbe1d6a352a
   m_configObjects:
     Unity.XR.Oculus.Settings: {fileID: 11400000, guid: 63ab3775d1cae96418f425f95ff38de7, type: 2}
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 052faaac586de48259a63d0c4782560b, type: 3}

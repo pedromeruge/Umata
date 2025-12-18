@@ -1,13 +1,22 @@
 using UnityEngine;
 using UnityEngine.SceneManagement;
-
-public class TransitionScene : MonoBehaviour
+public class HeightSceneTransition : MonoBehaviour
 {
-    void OggerEnter(Collider other)
+    [SerializeField] private Transform playerHead;   // XR Camera
+    [SerializeField] private float triggerHeight = 3f;
+    [SerializeField] private string sceneToLoad;
+
+    private bool triggered;
+
+    void Update()
     {
-      if (other.CompareTag("Player"))
-      {
-          SceneManager.LoadScene("garden");
-      }
+        if (triggered)
+            return;
+
+        if (playerHead.position.y >= triggerHeight)
+        {
+            triggered = true;
+            SceneManager.LoadScene(sceneToLoad);
+        }
     }
 }

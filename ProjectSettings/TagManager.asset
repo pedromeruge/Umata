@@ -15,6 +15,7 @@ TagManager:
   - G_Tissue
   - G_Water
   - G_Keyboard
+  - end_game
   layers:
   - Default
   - TransparentFX
