@@ -993,9 +993,9 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 399936942}
-        m_TargetAssemblyTypeName: SceneMan, Assembly-CSharp
-        m_MethodName: 
+      - m_Target: {fileID: 399936949}
+        m_TargetAssemblyTypeName: endScene, Assembly-CSharp
+        m_MethodName: backToMenu
         m_Mode: 1
         m_Arguments:
           m_ObjectArgument: {fileID: 0}
