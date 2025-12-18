@@ -12464,15 +12464,15 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 1417866194457644118, guid: 6ef35dc95ec6247f0b7ab242e2f54bf8, type: 3}
       propertyPath: m_Layer
-      value: 3
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 1760916575727566203, guid: 6ef35dc95ec6247f0b7ab242e2f54bf8, type: 3}
       propertyPath: m_Layer
-      value: 3
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 3581603160569327595, guid: 6ef35dc95ec6247f0b7ab242e2f54bf8, type: 3}
       propertyPath: m_Layer
-      value: 3
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 3608193793737195273, guid: 6ef35dc95ec6247f0b7ab242e2f54bf8, type: 3}
       propertyPath: m_Mass
@@ -12488,19 +12488,19 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3955226143973445581, guid: 6ef35dc95ec6247f0b7ab242e2f54bf8, type: 3}
       propertyPath: m_Layer
-      value: 3
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 5383129031664550193, guid: 6ef35dc95ec6247f0b7ab242e2f54bf8, type: 3}
       propertyPath: m_Layer
-      value: 3
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 7374168762258818946, guid: 6ef35dc95ec6247f0b7ab242e2f54bf8, type: 3}
       propertyPath: m_Layer
-      value: 3
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 8169125874793738998, guid: 6ef35dc95ec6247f0b7ab242e2f54bf8, type: 3}
       propertyPath: m_Layer
-      value: 3
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 8897974421882864301, guid: 6ef35dc95ec6247f0b7ab242e2f54bf8, type: 3}
       propertyPath: m_Name
@@ -12508,11 +12508,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8897974421882864301, guid: 6ef35dc95ec6247f0b7ab242e2f54bf8, type: 3}
       propertyPath: m_Layer
-      value: 3
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 8897974421882864301, guid: 6ef35dc95ec6247f0b7ab242e2f54bf8, type: 3}
       propertyPath: m_TagString
-      value: GRAB ME
+      value: Rubix Cube
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -24121,15 +24121,15 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 1417866194457644118, guid: 6ef35dc95ec6247f0b7ab242e2f54bf8, type: 3}
       propertyPath: m_Layer
-      value: 3
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 1760916575727566203, guid: 6ef35dc95ec6247f0b7ab242e2f54bf8, type: 3}
       propertyPath: m_Layer
-      value: 3
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 3581603160569327595, guid: 6ef35dc95ec6247f0b7ab242e2f54bf8, type: 3}
       propertyPath: m_Layer
-      value: 3
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 3608193793737195273, guid: 6ef35dc95ec6247f0b7ab242e2f54bf8, type: 3}
       propertyPath: m_Mass
@@ -24145,19 +24145,19 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3955226143973445581, guid: 6ef35dc95ec6247f0b7ab242e2f54bf8, type: 3}
       propertyPath: m_Layer
-      value: 3
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 5383129031664550193, guid: 6ef35dc95ec6247f0b7ab242e2f54bf8, type: 3}
       propertyPath: m_Layer
-      value: 3
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 7374168762258818946, guid: 6ef35dc95ec6247f0b7ab242e2f54bf8, type: 3}
       propertyPath: m_Layer
-      value: 3
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 8169125874793738998, guid: 6ef35dc95ec6247f0b7ab242e2f54bf8, type: 3}
       propertyPath: m_Layer
-      value: 3
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 8897974421882864301, guid: 6ef35dc95ec6247f0b7ab242e2f54bf8, type: 3}
       propertyPath: m_Name
@@ -24165,7 +24165,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8897974421882864301, guid: 6ef35dc95ec6247f0b7ab242e2f54bf8, type: 3}
       propertyPath: m_Layer
-      value: 3
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 8897974421882864301, guid: 6ef35dc95ec6247f0b7ab242e2f54bf8, type: 3}
       propertyPath: m_TagString
@@ -25470,15 +25470,15 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 1417866194457644118, guid: 6ef35dc95ec6247f0b7ab242e2f54bf8, type: 3}
       propertyPath: m_Layer
-      value: 3
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 1760916575727566203, guid: 6ef35dc95ec6247f0b7ab242e2f54bf8, type: 3}
       propertyPath: m_Layer
-      value: 3
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 3581603160569327595, guid: 6ef35dc95ec6247f0b7ab242e2f54bf8, type: 3}
       propertyPath: m_Layer
-      value: 3
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 3608193793737195273, guid: 6ef35dc95ec6247f0b7ab242e2f54bf8, type: 3}
       propertyPath: m_Mass
@@ -25494,19 +25494,19 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3955226143973445581, guid: 6ef35dc95ec6247f0b7ab242e2f54bf8, type: 3}
       propertyPath: m_Layer
-      value: 3
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 5383129031664550193, guid: 6ef35dc95ec6247f0b7ab242e2f54bf8, type: 3}
       propertyPath: m_Layer
-      value: 3
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 7374168762258818946, guid: 6ef35dc95ec6247f0b7ab242e2f54bf8, type: 3}
       propertyPath: m_Layer
-      value: 3
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 8169125874793738998, guid: 6ef35dc95ec6247f0b7ab242e2f54bf8, type: 3}
       propertyPath: m_Layer
-      value: 3
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 8897974421882864301, guid: 6ef35dc95ec6247f0b7ab242e2f54bf8, type: 3}
       propertyPath: m_Name
@@ -25514,7 +25514,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8897974421882864301, guid: 6ef35dc95ec6247f0b7ab242e2f54bf8, type: 3}
       propertyPath: m_Layer
-      value: 3
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 8897974421882864301, guid: 6ef35dc95ec6247f0b7ab242e2f54bf8, type: 3}
       propertyPath: m_TagString
@@ -30761,7 +30761,7 @@ Rigidbody:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 8186979079955886752}
   serializedVersion: 5
-  m_Mass: 1
+  m_Mass: 0.5
   m_LinearDamping: 0
   m_AngularDamping: 0.05
   m_CenterOfMass: {x: 0, y: 0, z: 0}
@@ -30800,7 +30800,7 @@ BoxCollider:
   m_Enabled: 1
   serializedVersion: 3
   m_Size: {x: 1.3643174, y: 1.2638093, z: 5.854917}
-  m_Center: {x: -0.6791926, y: 0.13190472, z: 3.0589077}
+  m_Center: {x: 5.7, y: 0.66, z: 3.0580907}
 --- !u!1 &1630103906
 GameObject:
   m_ObjectHideFlags: 0
@@ -109078,9 +109078,41 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 1417866194457644118, guid: 6ef35dc95ec6247f0b7ab242e2f54bf8, type: 3}
+      propertyPath: m_Layer
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1760916575727566203, guid: 6ef35dc95ec6247f0b7ab242e2f54bf8, type: 3}
+      propertyPath: m_Layer
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3581603160569327595, guid: 6ef35dc95ec6247f0b7ab242e2f54bf8, type: 3}
+      propertyPath: m_Layer
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3955226143973445581, guid: 6ef35dc95ec6247f0b7ab242e2f54bf8, type: 3}
+      propertyPath: m_Layer
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5383129031664550193, guid: 6ef35dc95ec6247f0b7ab242e2f54bf8, type: 3}
+      propertyPath: m_Layer
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7374168762258818946, guid: 6ef35dc95ec6247f0b7ab242e2f54bf8, type: 3}
+      propertyPath: m_Layer
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8169125874793738998, guid: 6ef35dc95ec6247f0b7ab242e2f54bf8, type: 3}
+      propertyPath: m_Layer
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 8897974421882864301, guid: 6ef35dc95ec6247f0b7ab242e2f54bf8, type: 3}
       propertyPath: m_Name
       value: Rubix Cube
+      objectReference: {fileID: 0}
+    - target: {fileID: 8897974421882864301, guid: 6ef35dc95ec6247f0b7ab242e2f54bf8, type: 3}
+      propertyPath: m_Layer
+      value: 0
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
