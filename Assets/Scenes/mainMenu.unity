@@ -10000,19 +10000,13 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: 'Bring happiness to the office workers! A game that actively rewards you
-    for doing the right thing.
+  m_text: 'The mood around the office has been pretty bleak lately, it''s up to you
+    to light things up! Why don''t you give your colleagues something that will cheer
+    them up?
 
 
-    When you start the game you will find six employees''
-    that have something on their mind. Your task is to give them the item that they
-    want. To do so, you need to watch their emotions and find an item around the
-    office that relates to that emotion. Once the item is found, you must deposit
-    it in the box on top of each employee desk.
-
-
-    Each item will bring color
-    to the scene, and you will be get a watering plant item to water your own plant.'
+    Don''t forget to water the potted plant too, good things come
+    to those who work for them!'
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
   m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
