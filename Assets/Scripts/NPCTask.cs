@@ -18,6 +18,7 @@ public class NPCTask : MonoBehaviour
 
     [Header("Object References")]
     [SerializeField] private TaskObjectReceiver taskReceiver;
+    [SerializeField] private GameObject wateringCanObject;
     private EmotionUIController emotionUIController;
     private bool taskCompleted = false;
 
@@ -76,9 +77,19 @@ public class NPCTask : MonoBehaviour
                 audioSource.PlayOneShot(completeTaskSFX);
             }
 
+            EnableWateringCan();
+            
             ColorProgression.Instance?.AdvanceColor();
 
             GlobalTaskManager.instance.addCompletedTask(this);
+        }
+    }
+
+    private void EnableWateringCan()
+    {
+        if (wateringCanObject != null)
+        {
+            wateringCanObject.SetActive(true);
         }
     }
 }

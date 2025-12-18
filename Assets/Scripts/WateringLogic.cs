@@ -1,3 +1,4 @@
+using System.Collections;
 using UnityEngine;
 
 public class WateringLogic : MonoBehaviour
@@ -15,9 +16,11 @@ public class WateringLogic : MonoBehaviour
 
     [Header("Water Visuals")]
     [SerializeField] private ParticleSystem waterParticles;
+    [SerializeField] private GameObject waterPlane;
 
     private WaterableScript currentTarget;
     private float waterTimer;
+    private bool doneWatering; // to prevent multiple growths per watering can
 
     void Update()
     {
@@ -35,6 +38,9 @@ public class WateringLogic : MonoBehaviour
 
     bool IsPouring()
     {
+        if (doneWatering)
+            return false;
+            
         // Read local X rotation (0–360)
         float xRotation = transform.localEulerAngles.x;
 
@@ -81,7 +87,7 @@ public class WateringLogic : MonoBehaviour
                 {
                     Debug.Log("WateringLogic: water object " + currentTarget.gameObject.name);
                     currentTarget.Grow();
-                    ResetWatering();
+                    StartCoroutine(DisableWateringCanAfterDelay(1f));
                 }
             }
         }
@@ -107,6 +113,24 @@ public class WateringLogic : MonoBehaviour
     {
         waterTimer = 0f;
         currentTarget = null;
+    }
+
+    private IEnumerator DisableWateringCanAfterDelay(float delay)
+    {
+        // Prevent multiple coroutines from starting
+        if (doneWatering)
+            yield break;
+
+        doneWatering = true; // mark as used immediately to stop further pouring
+
+        // Optionally stop particles first
+        stopWaterParticle();
+
+        // Wait for the specified delay
+        yield return new WaitForSeconds(delay);
+
+        // Disable the visual plane or the entire can
+        waterPlane.SetActive(false);
     }
 
     void OnDrawGizmos()
