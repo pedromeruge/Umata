@@ -1,7 +1,7 @@
 # 📖 Overview
 
 *Umata Demo (click to open)*
-[![Umata Demo](repo_description/cover_art.png)](https://youtu.be/lY-H9v1u9Is)
+[![Umata Demo](repo_description/video_placeholder.png)](https://youtu.be/lY-H9v1u9Is)
 
 **Umata** is a virtual reality experience developed in Unity where the player takes the role of an office boss tasked with bringing happiness back to a bleak and colourless workplace. By fulfilling the needs of employees, the player gradually transforms the office into a colourful and lively environment.
 
