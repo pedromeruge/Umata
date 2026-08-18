@@ -1,7 +1,7 @@
 # 📖 Overview
 
 *Umata Demo (click to open)*
-[![Umata Demo](repo_description/cover_art.png)](repo_description/demo.mp4)
+[![Umata Demo](repo_description/cover_art.png)](https://youtu.be/lY-H9v1u9Is)
 
 **Umata** is a virtual reality experience developed in Unity where the player takes the role of an office boss tasked with bringing happiness back to a bleak and colourless workplace. By fulfilling the needs of employees, the player gradually transforms the office into a colourful and lively environment.
 
@@ -30,7 +30,7 @@ The game is designed to be played **stationary**, but requires sufficient space 
 # 🎬 Documentation
 
 * Report: [Umata Report](repo_description/report.pdf)
-* Build: [Umata APK](builds/umata.apk)
+* Build: [Umata APK](https://drive.google.com/file/d/17v7MvB5b-XlawghIiXdvm_34Wcf-5ogP/view?usp=sharing)
 
 ---
 
@@ -40,6 +40,6 @@ The game is designed to be played **stationary**, but requires sufficient space 
 * **Martim Miranda Maciel** ([GitHub](https://github.com/Aecesaje))
 * **Pedro Miguel Meruge Ferreira** ([GitHub](https://github.com/pedromeruge))
 
----
+> Forked from https://github.com/Aecesaje/Umata
 
 "Virtual and Augmented Reality" Course Project — Faculty of Engineering, University of Porto 2024/2025
